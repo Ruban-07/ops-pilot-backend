@@ -27,7 +27,8 @@ Our architecture is built efficiently using the following core technologies. Eac
 Clone the backend repository to your local machine:
 
 ```bash
-git clone <repository_url>
+git clone https://github.com/Ruban-07/ops-pilot-backend
+
 cd ops-pilot-backend
 ```
 
